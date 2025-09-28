@@ -1,11 +1,11 @@
 {
   "name": "navaid",
-  "version": "1.2.0",
+  "version": "2.0.0",
   "repository": "lukeed/navaid",
   "description": "A navigation aid (aka, router) for the browser in 865 bytes~!",
-  "unpkg": "dist/navaid.min.js",
   "module": "dist/navaid.mjs",
-  "main": "dist/navaid.js",
+  "type": "module",
+  "exports": "./dist/navaid.mjs",
   "types": "index.d.ts",
   "license": "MIT",
   "author": {
@@ -14,12 +14,12 @@
     "url": "https://lukeed.com"
   },
   "engines": {
-    "node": ">= 6"
+    "node": ">= 20"
   },
   "scripts": {
     "build": "node builder",
     "pretest": "npm run build",
-    "test": "uvu -r esm test"
+    "test": "uvu test"
   },
   "files": [
     "*.d.ts",
@@ -31,14 +31,13 @@
     "router"
   ],
   "dependencies": {
-    "regexparam": "^1.0.2"
+    "regexparam": "^3.0.0"
   },
   "devDependencies": {
-    "esm": "3.2.25",
-    "gzip-size": "5.1.1",
-    "mk-dirs": "2.1.0",
-    "pretty-bytes": "5.3.0",
-    "terser": "4.8.0",
-    "uvu": "0.3.3"
+    "gzip-size": "7.0.0",
+    "mk-dirs": "3.0.0",
+    "pretty-bytes": "7.1.0",
+    "terser": "5.44.0",
+    "uvu": "0.5.6"
   }
 }
